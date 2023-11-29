@@ -1,8 +1,15 @@
 # Developer’s Manual
 ## Development
 ### Prerequisites for Development
-#### Where to get the Source Code?
-* hi
+#### Source Code Control Setup
+* Git is used as the SCM tool and either GitHub or Azure DevOps will be used for better utilizing Git.
+* Clone the Repository to a Local Environment to Use Visual Studio Code for Development.
+* Once the Repository is cloned, Open the Repository in Visual Studio Code.
+* Change to the Branch which was created for developing the specific requirement at hand.
+* Before Beginning Development, execute a `Fetch` Command which checks if any updates have happened to the Cloud Repository after it was Cloned.
+* If no Branch was created for Developing the requirement at hand, create a new Branch and set the Source Branch as the Main or Master Branch.
+* Name the Branch as per the rules specified in the [Branch Rules](https://github.com/Sivaguru-Muralidharan/Developer-Tool-Kit-AL/wiki/Branch-Naming-Rules) Document
+* Once the Branch is created, the Re
 ### Dependency Handling
 * When working with Extensions with Other Extensions Depending on it, Making or Breaking Code is not far away from each other.
 * Changes made in One Extension may reflect badly in its Dependent Extensions.
