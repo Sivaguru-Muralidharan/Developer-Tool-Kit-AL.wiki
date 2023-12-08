@@ -1,1 +1,1 @@
-[Index](//Documentation/Handbook/Index.md)
+[Index](https://github.com/Sivaguru-Muralidharan/Developer-Tool-Kit-AL/blob/925c947e0d86288a38b1193f3cb6aad100481f64/Documentation/Handbook/Index.md)
